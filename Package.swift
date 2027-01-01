@@ -16,9 +16,9 @@ let package = Package(
         // Targets can depend on other targets in this package and products from dependencies.
         .binaryTarget(
             name: "CleverVpnKit",
-            url: "https://github.com/clever-vpn/clever-vpn-kit/releases/download/v2.1.12/CleverVpnKit.xcframework.zip",
+            url: "https://github.com/clever-vpn/clever-vpn-kit/releases/download/v2.1.13/CleverVpnKit.xcframework.zip",
             // path: "../apple/clever-vpn-apple-kit/DistributeTools/output/CleverVpnKit.xcframework.zip",
-            checksum: "4f8129ff397c52b7030f756f7bf30e4886211fe85097aa8e5b09819f5c927f10"
+            checksum: "a12c71d4f3dde3ca99d75b15af6ae9f8869cd1faa26083e1f46b728fa4f975c7"
         ),
     ]
 )
